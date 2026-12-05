@@ -1,0 +1,162 @@
+{
+  "model": "glm-4.6v",
+  "tasks": 8,
+  "full_image_accuracy": 0.625,
+  "crop_accuracy": 0.625,
+  "recovered_by_crop": 1,
+  "lost_by_crop": 1,
+  "rows": [
+    {
+      "task_id": "vf-class-easy-01",
+      "family": "defect_classification",
+      "full_image_correct": true,
+      "crop_correct": true,
+      "expected": "missing_component",
+      "full_answer": {
+        "answer": "missing_component",
+        "bounding_box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 0.95,
+        "evidence": "C2's silkscreen outline and pads are present but no component body is mounted there, unlike other capacitors."
+      },
+      "crop_answer": "missing_component"
+    },
+    {
+      "task_id": "vf-class-easy-02",
+      "family": "defect_classification",
+      "full_image_correct": false,
+      "crop_correct": false,
+      "expected": "extra_component",
+      "full_answer": {
+        "answer": "wrong_component",
+        "bounding_box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 0.7,
+        "evidence": "X1 is labeled as a crystal but its package appears identical to a small chip capacitor like C1/C3, suggesting the wrong component type was placed."
+      },
+      "crop_answer": "wrong_component"
+    },
+    {
+      "task_id": "vf-class-easy-03",
+      "family": "defect_classification",
+      "full_image_correct": false,
+      "crop_correct": false,
+      "expected": "wrong_component",
+      "full_answer": {
+        "answer": "shifted_component",
+        "bounding_box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 0.85,
+        "evidence": "The U2 component body is offset to the left of its four-pad outline, not centered on its footprint pads like the other ICs."
+      },
+      "crop_answer": "shifted_component"
+    },
+    {
+      "task_id": "vf-class-medium-01",
+      "family": "defect_classification",
+      "full_image_correct": true,
+      "crop_correct": true,
+      "expected": "missing_component",
+      "full_answer": {
+        "answer": "missing_component",
+        "bounding_box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 0.95,
+        "evidence": "The J2 footprint shows only empty pads and silkscreen outline with no connector installed."
+      },
+      "crop_answer": "missing_component"
+    },
+    {
+      "task_id": "vf-class-medium-02",
+      "family": "defect_classification",
+      "full_image_correct": true,
+      "crop_correct": false,
+      "expected": "wrong_component",
+      "full_answer": {
+        "answer": "wrong_component",
+        "bounding_box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 0.85,
+        "evidence": "C3 is populated with a small tan resistor-style chip unlike the brown tantalum capacitor style seen at C1 and C2, indicating the wrong component type was installed."
+      },
+      "crop_answer": "polarity_reversed"
+    },
+    {
+      "task_id": "vf-class-medium-03",
+      "family": "defect_classification",
+      "full_image_correct": false,
+      "crop_correct": true,
+      "expected": "shifted_component",
+      "full_answer": {
+        "answer": "missing_component",
+        "bounding_box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 0.9,
+        "evidence": "Reference designator U3 is absent from the board while U1, U2, U4 and U5 are all populated, indicating U3 is missing."
+      },
+      "crop_answer": "shifted_component"
+    },
+    {
+      "task_id": "vf-class-hard-01",
+      "family": "defect_classification",
+      "full_image_correct": true,
+      "crop_correct": true,
+      "expected": "rotated_component",
+      "full_answer": {
+        "answer": "rotated_component",
+        "bounding_box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 0.9,
+        "evidence": "R2 is mounted vertically while all other resistors (R1, R3, R4, R5, R6, R7) are horizontally oriented relative to their pads."
+      },
+      "crop_answer": "rotated_component"
+    },
+    {
+      "task_id": "vf-class-hard-02",
+      "family": "defect_classification",
+      "full_image_correct": true,
+      "crop_correct": true,
+      "expected": "missing_component",
+      "full_answer": {
+        "answer": "missing_component",
+        "bounding_box": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "confidence": 0.95,
+        "evidence": "U3's silkscreen outline and pads are present but no component body is mounted there, unlike all other labeled parts."
+      },
+      "crop_answer": "missing_component"
+    }
+  ]
+}

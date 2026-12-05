@@ -1,0 +1,263 @@
+{
+  "task_id": "vf-orient-medium-02",
+  "family": "orientation_check",
+  "difficulty": "medium",
+  "answer_type": "bool",
+  "params": {
+    "refdes": "U4"
+  },
+  "expected": {
+    "answer": "yes"
+  },
+  "checks": [
+    {
+      "id": "schema",
+      "weight": 0.1
+    },
+    {
+      "id": "answer",
+      "weight": 0.8
+    },
+    {
+      "id": "evidence",
+      "weight": 0.1
+    }
+  ],
+  "weights": {
+    "answer": 1.0
+  },
+  "scene": {
+    "scene_id": "PCB-2083584941",
+    "seed": 2083584941,
+    "difficulty": "medium",
+    "width": 1024,
+    "height": 1024,
+    "board_rotation": 0,
+    "golden": true,
+    "components": [
+      {
+        "refdes": "LED1",
+        "kind": "led",
+        "x": 430,
+        "y": 693,
+        "w": 30,
+        "h": 30,
+        "expected_rotation": 90,
+        "rotation": 90,
+        "extra": false
+      },
+      {
+        "refdes": "R1",
+        "kind": "resistor",
+        "x": 278,
+        "y": 512,
+        "w": 62,
+        "h": 26,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "U1",
+        "kind": "ic",
+        "x": 746,
+        "y": 150,
+        "w": 92,
+        "h": 58,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "LED2",
+        "kind": "led",
+        "x": 741,
+        "y": 696,
+        "w": 30,
+        "h": 30,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "L1",
+        "kind": "inductor",
+        "x": 432,
+        "y": 514,
+        "w": 56,
+        "h": 38,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "U2",
+        "kind": "ic",
+        "x": 128,
+        "y": 148,
+        "w": 92,
+        "h": 58,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "U3",
+        "kind": "ic",
+        "x": 591,
+        "y": 873,
+        "w": 92,
+        "h": 58,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "C1",
+        "kind": "capacitor",
+        "x": 742,
+        "y": 875,
+        "w": 48,
+        "h": 34,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "U4",
+        "kind": "ic",
+        "x": 275,
+        "y": 881,
+        "w": 92,
+        "h": 58,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "J1",
+        "kind": "connector",
+        "x": 590,
+        "y": 698,
+        "w": 72,
+        "h": 44,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "D1",
+        "kind": "diode",
+        "x": 123,
+        "y": 696,
+        "w": 50,
+        "h": 22,
+        "expected_rotation": 90,
+        "rotation": 90,
+        "extra": false
+      },
+      {
+        "refdes": "C2",
+        "kind": "capacitor",
+        "x": 435,
+        "y": 330,
+        "w": 48,
+        "h": 34,
+        "expected_rotation": 90,
+        "rotation": 90,
+        "extra": false
+      },
+      {
+        "refdes": "D2",
+        "kind": "diode",
+        "x": 592,
+        "y": 510,
+        "w": 50,
+        "h": 22,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "U5",
+        "kind": "ic",
+        "x": 898,
+        "y": 510,
+        "w": 92,
+        "h": 58,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "LED3",
+        "kind": "led",
+        "x": 279,
+        "y": 698,
+        "w": 30,
+        "h": 30,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "J2",
+        "kind": "connector",
+        "x": 740,
+        "y": 330,
+        "w": 72,
+        "h": 44,
+        "expected_rotation": 90,
+        "rotation": 90,
+        "extra": false
+      },
+      {
+        "refdes": "R2",
+        "kind": "resistor",
+        "x": 119,
+        "y": 881,
+        "w": 62,
+        "h": 26,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "R3",
+        "kind": "resistor",
+        "x": 124,
+        "y": 511,
+        "w": 62,
+        "h": 26,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "C3",
+        "kind": "capacitor",
+        "x": 430,
+        "y": 142,
+        "w": 48,
+        "h": 34,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "R4",
+        "kind": "resistor",
+        "x": 282,
+        "y": 331,
+        "w": 62,
+        "h": 26,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      }
+    ],
+    "extras": [],
+    "defects": []
+  },
+  "scene_b": null
+}

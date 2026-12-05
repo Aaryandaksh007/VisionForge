@@ -1,0 +1,345 @@
+{
+  "models": [
+    "glm-4.6v",
+    "glm-5.3-flash"
+  ],
+  "tasks": 72,
+  "comparison_subset": true,
+  "per_model": {
+    "glm-4.6v": {
+      "tasks": 72,
+      "mean_reward": 0.7806,
+      "answer_accuracy": 0.75,
+      "schema_rate": 1.0,
+      "errors": 0
+    },
+    "glm-5.3-flash": {
+      "tasks": 72,
+      "mean_reward": 0.7306,
+      "answer_accuracy": 0.7361,
+      "schema_rate": 1.0,
+      "errors": 0
+    }
+  },
+  "per_family": {
+    "defect_identification": {
+      "glm-4.6v": {
+        "n": 9,
+        "mean_reward": 0.3778,
+        "answer_accuracy": 0.2222
+      },
+      "glm-5.3-flash": {
+        "n": 9,
+        "mean_reward": 0.2,
+        "answer_accuracy": 0.0
+      }
+    },
+    "defect_classification": {
+      "glm-4.6v": {
+        "n": 9,
+        "mean_reward": 0.6444,
+        "answer_accuracy": 0.5556
+      },
+      "glm-5.3-flash": {
+        "n": 9,
+        "mean_reward": 0.7333,
+        "answer_accuracy": 0.6667
+      }
+    },
+    "defect_localization": {
+      "glm-4.6v": {
+        "n": 9,
+        "mean_reward": 1.0,
+        "answer_accuracy": 1.0
+      },
+      "glm-5.3-flash": {
+        "n": 9,
+        "mean_reward": 0.6667,
+        "answer_accuracy": 1.0
+      }
+    },
+    "component_counting": {
+      "glm-4.6v": {
+        "n": 9,
+        "mean_reward": 0.9111,
+        "answer_accuracy": 0.8889
+      },
+      "glm-5.3-flash": {
+        "n": 9,
+        "mean_reward": 0.9111,
+        "answer_accuracy": 0.8889
+      }
+    },
+    "spatial_relation": {
+      "glm-4.6v": {
+        "n": 9,
+        "mean_reward": 1.0,
+        "answer_accuracy": 1.0
+      },
+      "glm-5.3-flash": {
+        "n": 9,
+        "mean_reward": 0.9111,
+        "answer_accuracy": 0.8889
+      }
+    },
+    "multi_hop_spatial": {
+      "glm-4.6v": {
+        "n": 9,
+        "mean_reward": 0.8222,
+        "answer_accuracy": 0.7778
+      },
+      "glm-5.3-flash": {
+        "n": 9,
+        "mean_reward": 0.7333,
+        "answer_accuracy": 0.6667
+      }
+    },
+    "reference_comparison": {
+      "glm-4.6v": {
+        "n": 9,
+        "mean_reward": 0.6667,
+        "answer_accuracy": 0.7778
+      },
+      "glm-5.3-flash": {
+        "n": 9,
+        "mean_reward": 0.7778,
+        "answer_accuracy": 0.8889
+      }
+    },
+    "orientation_check": {
+      "glm-4.6v": {
+        "n": 9,
+        "mean_reward": 0.8222,
+        "answer_accuracy": 0.7778
+      },
+      "glm-5.3-flash": {
+        "n": 9,
+        "mean_reward": 0.9111,
+        "answer_accuracy": 0.8889
+      }
+    }
+  },
+  "per_difficulty": {
+    "easy": {
+      "glm-4.6v": {
+        "n": 24,
+        "mean_reward": 0.7833,
+        "answer_accuracy": 0.75
+      },
+      "glm-5.3-flash": {
+        "n": 24,
+        "mean_reward": 0.7083,
+        "answer_accuracy": 0.7083
+      }
+    },
+    "medium": {
+      "glm-4.6v": {
+        "n": 24,
+        "mean_reward": 0.7083,
+        "answer_accuracy": 0.6667
+      },
+      "glm-5.3-flash": {
+        "n": 24,
+        "mean_reward": 0.7167,
+        "answer_accuracy": 0.7083
+      }
+    },
+    "hard": {
+      "glm-4.6v": {
+        "n": 24,
+        "mean_reward": 0.85,
+        "answer_accuracy": 0.8333
+      },
+      "glm-5.3-flash": {
+        "n": 24,
+        "mean_reward": 0.7667,
+        "answer_accuracy": 0.7917
+      }
+    }
+  },
+  "checks": {
+    "schema": {
+      "glm-4.6v": 1.0,
+      "glm-5.3-flash": 1.0
+    },
+    "answer": {
+      "glm-4.6v": 0.75,
+      "glm-5.3-flash": 0.7361
+    },
+    "bbox": {
+      "glm-4.6v": 1.0,
+      "glm-5.3-flash": 0.4444
+    },
+    "defect_type": {
+      "glm-4.6v": 0.0,
+      "glm-5.3-flash": 0.2222
+    },
+    "evidence": {
+      "glm-4.6v": 1.0,
+      "glm-5.3-flash": 1.0
+    }
+  },
+  "confusion": {
+    "glm-4.6v": {
+      "missing_component": {
+        "missing_component": 3
+      },
+      "extra_component": {
+        "wrong_component": 1
+      },
+      "wrong_component": {
+        "shifted_component": 1,
+        "wrong_component": 1
+      },
+      "shifted_component": {
+        "missing_component": 1
+      },
+      "rotated_component": {
+        "rotated_component": 1,
+        "shifted_component": 1
+      }
+    },
+    "glm-5.3-flash": {
+      "missing_component": {
+        "missing_component": 3
+      },
+      "extra_component": {
+        "wrong_component": 1
+      },
+      "wrong_component": {
+        "shifted_component": 1,
+        "wrong_component": 1
+      },
+      "shifted_component": {
+        "shifted_component": 1
+      },
+      "rotated_component": {
+        "rotated_component": 1,
+        "shifted_component": 1
+      }
+    }
+  },
+  "hallucination": {
+    "glm-4.6v": {
+      "n": 5,
+      "false_positive_rate": 1.0
+    },
+    "glm-5.3-flash": {
+      "n": 5,
+      "false_positive_rate": 1.0
+    }
+  },
+  "identification_split": {
+    "glm-4.6v": {
+      "clean_boards": {
+        "n": 5,
+        "false_positive_rate": 1.0
+      },
+      "defective_boards": {
+        "n": 4,
+        "answer_accuracy": 0.5
+      }
+    },
+    "glm-5.3-flash": {
+      "clean_boards": {
+        "n": 5,
+        "false_positive_rate": 1.0
+      },
+      "defective_boards": {
+        "n": 4,
+        "answer_accuracy": 0.0
+      }
+    }
+  },
+  "confidence_intervals": {
+    "glm-4.6v": {
+      "defect_identification": [
+        0.0632,
+        0.5474
+      ],
+      "defect_classification": [
+        0.2666,
+        0.8112
+      ],
+      "defect_localization": [
+        0.7008,
+        1.0
+      ],
+      "component_counting": [
+        0.565,
+        0.9801
+      ],
+      "spatial_relation": [
+        0.7008,
+        1.0
+      ],
+      "multi_hop_spatial": [
+        0.4526,
+        0.9368
+      ],
+      "reference_comparison": [
+        0.4526,
+        0.9368
+      ],
+      "orientation_check": [
+        0.4526,
+        0.9368
+      ]
+    },
+    "glm-5.3-flash": {
+      "defect_identification": [
+        0.0,
+        0.2992
+      ],
+      "defect_classification": [
+        0.3542,
+        0.8794
+      ],
+      "defect_localization": [
+        0.7008,
+        1.0
+      ],
+      "component_counting": [
+        0.565,
+        0.9801
+      ],
+      "spatial_relation": [
+        0.565,
+        0.9801
+      ],
+      "multi_hop_spatial": [
+        0.3542,
+        0.8794
+      ],
+      "reference_comparison": [
+        0.565,
+        0.9801
+      ],
+      "orientation_check": [
+        0.565,
+        0.9801
+      ]
+    }
+  },
+  "taxonomy": {
+    "glm-4.6v": {
+      "abstention_false_positive": 5,
+      "defect_detection_miss": 2,
+      "defect_classification": 4,
+      "counting": 1,
+      "reference_comparison": 9,
+      "spatial_topological": 2,
+      "orientation_reasoning": 2
+    },
+    "glm-5.3-flash": {
+      "abstention_false_positive": 5,
+      "defect_detection_miss": 4,
+      "defect_classification": 3,
+      "bbox_localization": 5,
+      "counting": 1,
+      "spatial_topological": 4,
+      "reference_comparison": 7,
+      "orientation_reasoning": 1
+    }
+  }
+}

@@ -1,0 +1,28 @@
+schema_version = "1.4"
+
+[task]
+name = "visionforge/vf-spatial-medium-01-twin"
+version = "1.0.0"
+description = "PCB inspection task: spatial_relation (medium)."
+authors = [{ name = "VisionForge QA" }]
+keywords = ["vision", "pcb", "inspection", "spatial_relation", "medium"]
+
+[metadata]
+family = "spatial_relation"
+difficulty = "medium"
+image_family = "pcb"
+answer_type = "refdes"
+base_commit = "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
+harbor_version = "0.25.x"
+generator = "visionforge-qa 1.0.0"
+dataset = "visionforge-pcb-v1"
+
+[agent]
+timeout_sec = 900.0
+user = "agent"
+
+[verifier]
+timeout_sec = 300.0
+
+[environment]
+build_timeout_sec = 600.0

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "visionforge-qa"
+version = "1.0.0"
+description = "Ground-truth-driven PCB inspection benchmark factory for Harbor v0.25.x"
+requires-python = ">=3.11"
+dependencies = [
+  "click>=8.5.1,<9",
+  "pillow>=11.0",
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "matplotlib>=3.8",
+]
+
+[project.scripts]
+visionforge = "visionforge.cli:cli"
+
+[tool.setuptools]
+packages = ["visionforge", "visionforge.evaluation"]

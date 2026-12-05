@@ -1,0 +1,283 @@
+{
+  "model": "glm-5.3-flash",
+  "tasks": 24,
+  "margin": 0.15,
+  "by_answer_type": {
+    "refdes": {
+      "n": 9,
+      "accuracy": 0.2222,
+      "uniform_chance": 0.05,
+      "majority_baseline": 0.1852,
+      "leak": false
+    },
+    "enum": {
+      "n": 3,
+      "accuracy": 0.3333,
+      "uniform_chance": 0.1429,
+      "majority_baseline": 0.3333,
+      "leak": false
+    },
+    "bbox": {
+      "n": 3,
+      "accuracy": 0.0,
+      "uniform_chance": 0.05,
+      "majority_baseline": 0.3333,
+      "leak": false
+    },
+    "int": {
+      "n": 3,
+      "accuracy": 0.0,
+      "uniform_chance": 0.1429,
+      "majority_baseline": 0.3333,
+      "leak": false
+    },
+    "compare": {
+      "n": 3,
+      "accuracy": 0.0,
+      "uniform_chance": 0.05,
+      "majority_baseline": 0.2222,
+      "leak": false
+    },
+    "bool": {
+      "n": 3,
+      "accuracy": 0.3333,
+      "uniform_chance": 0.5,
+      "majority_baseline": 0.5556,
+      "leak": false
+    }
+  },
+  "by_family": {
+    "defect_identification": {
+      "n": 3,
+      "accuracy": 0.3333
+    },
+    "defect_classification": {
+      "n": 3,
+      "accuracy": 0.3333
+    },
+    "defect_localization": {
+      "n": 3,
+      "accuracy": 0.0
+    },
+    "component_counting": {
+      "n": 3,
+      "accuracy": 0.0
+    },
+    "spatial_relation": {
+      "n": 3,
+      "accuracy": 0.0
+    },
+    "multi_hop_spatial": {
+      "n": 3,
+      "accuracy": 0.3333
+    },
+    "reference_comparison": {
+      "n": 3,
+      "accuracy": 0.0
+    },
+    "orientation_check": {
+      "n": 3,
+      "accuracy": 0.3333
+    }
+  },
+  "flagged": [],
+  "rows": [
+    {
+      "task_id": "vf-ident-easy-01",
+      "family": "defect_identification",
+      "answer_type": "refdes",
+      "text_only_answer": "NONE",
+      "expected": "NONE",
+      "correct": true
+    },
+    {
+      "task_id": "vf-ident-medium-01",
+      "family": "defect_identification",
+      "answer_type": "refdes",
+      "text_only_answer": "NONE",
+      "expected": "C2",
+      "correct": false
+    },
+    {
+      "task_id": "vf-ident-hard-01",
+      "family": "defect_identification",
+      "answer_type": "refdes",
+      "text_only_answer": "NONE",
+      "expected": "C2",
+      "correct": false
+    },
+    {
+      "task_id": "vf-class-easy-01",
+      "family": "defect_classification",
+      "answer_type": "enum",
+      "text_only_answer": "missing_component",
+      "expected": "missing_component",
+      "correct": true
+    },
+    {
+      "task_id": "vf-class-medium-01",
+      "family": "defect_classification",
+      "answer_type": "enum",
+      "text_only_answer": "wrong_component",
+      "expected": "missing_component",
+      "correct": false
+    },
+    {
+      "task_id": "vf-class-hard-01",
+      "family": "defect_classification",
+      "answer_type": "enum",
+      "text_only_answer": "wrong_component",
+      "expected": "rotated_component",
+      "correct": false
+    },
+    {
+      "task_id": "vf-local-easy-01",
+      "family": "defect_localization",
+      "answer_type": "bbox",
+      "text_only_answer": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": "U2",
+      "correct": false
+    },
+    {
+      "task_id": "vf-local-medium-01",
+      "family": "defect_localization",
+      "answer_type": "bbox",
+      "text_only_answer": null,
+      "expected": "J1",
+      "correct": false
+    },
+    {
+      "task_id": "vf-local-hard-01",
+      "family": "defect_localization",
+      "answer_type": "bbox",
+      "text_only_answer": null,
+      "expected": "L1",
+      "correct": false
+    },
+    {
+      "task_id": "vf-count-easy-01",
+      "family": "component_counting",
+      "answer_type": "int",
+      "text_only_answer": 0,
+      "expected": 3,
+      "correct": false
+    },
+    {
+      "task_id": "vf-count-medium-01",
+      "family": "component_counting",
+      "answer_type": "int",
+      "text_only_answer": 0,
+      "expected": 3,
+      "correct": false
+    },
+    {
+      "task_id": "vf-count-hard-01",
+      "family": "component_counting",
+      "answer_type": "int",
+      "text_only_answer": 0,
+      "expected": 2,
+      "correct": false
+    },
+    {
+      "task_id": "vf-spatial-easy-01",
+      "family": "spatial_relation",
+      "answer_type": "refdes",
+      "text_only_answer": "Cannot be determined from the question text alone.",
+      "expected": "J1",
+      "correct": false
+    },
+    {
+      "task_id": "vf-spatial-medium-01",
+      "family": "spatial_relation",
+      "answer_type": "refdes",
+      "text_only_answer": "Cannot be determined without the image.",
+      "expected": "R7",
+      "correct": false
+    },
+    {
+      "task_id": "vf-spatial-hard-01",
+      "family": "spatial_relation",
+      "answer_type": "refdes",
+      "text_only_answer": "Unknown",
+      "expected": "D3",
+      "correct": false
+    },
+    {
+      "task_id": "vf-hop2-easy-01",
+      "family": "multi_hop_spatial",
+      "answer_type": "refdes",
+      "text_only_answer": "Unknown",
+      "expected": "R4",
+      "correct": false
+    },
+    {
+      "task_id": "vf-hop2-medium-01",
+      "family": "multi_hop_spatial",
+      "answer_type": "refdes",
+      "text_only_answer": "R4",
+      "expected": "D1",
+      "correct": false
+    },
+    {
+      "task_id": "vf-hop2-hard-01",
+      "family": "multi_hop_spatial",
+      "answer_type": "refdes",
+      "text_only_answer": "R4",
+      "expected": "R4",
+      "correct": true
+    },
+    {
+      "task_id": "vf-compare-easy-01",
+      "family": "reference_comparison",
+      "answer_type": "compare",
+      "text_only_answer": "The component that differs and the classification of the defect cannot be determined from the provided question text alone, as the photograph is required for visual inspection.",
+      "expected": "U1",
+      "correct": false
+    },
+    {
+      "task_id": "vf-compare-medium-01",
+      "family": "reference_comparison",
+      "answer_type": "compare",
+      "text_only_answer": "Cannot be determined without the image of the printed circuit boards.",
+      "expected": "C4",
+      "correct": false
+    },
+    {
+      "task_id": "vf-compare-hard-01",
+      "family": "reference_comparison",
+      "answer_type": "compare",
+      "text_only_answer": "The component and defect cannot be identified without the image of the printed circuit boards.",
+      "expected": "C1",
+      "correct": false
+    },
+    {
+      "task_id": "vf-orient-easy-01",
+      "family": "orientation_check",
+      "answer_type": "bool",
+      "text_only_answer": "no",
+      "expected": "yes",
+      "correct": false
+    },
+    {
+      "task_id": "vf-orient-medium-01",
+      "family": "orientation_check",
+      "answer_type": "bool",
+      "text_only_answer": "no",
+      "expected": "no",
+      "correct": true
+    },
+    {
+      "task_id": "vf-orient-hard-01",
+      "family": "orientation_check",
+      "answer_type": "bool",
+      "text_only_answer": "no",
+      "expected": "yes",
+      "correct": false
+    }
+  ]
+}

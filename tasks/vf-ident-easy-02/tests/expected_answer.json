@@ -1,0 +1,219 @@
+{
+  "task_id": "vf-ident-easy-02",
+  "family": "defect_identification",
+  "difficulty": "easy",
+  "answer_type": "refdes",
+  "params": {},
+  "expected": {
+    "answer": "X1"
+  },
+  "checks": [
+    {
+      "id": "schema",
+      "weight": 0.1
+    },
+    {
+      "id": "answer",
+      "weight": 0.8
+    },
+    {
+      "id": "evidence",
+      "weight": 0.1
+    }
+  ],
+  "weights": {
+    "answer": 1.0
+  },
+  "scene": {
+    "scene_id": "PCB-1375016679",
+    "seed": 1375016679,
+    "difficulty": "easy",
+    "width": 1024,
+    "height": 1024,
+    "board_rotation": 0,
+    "golden": false,
+    "components": [
+      {
+        "refdes": "C1",
+        "kind": "capacitor",
+        "x": 439,
+        "y": 697,
+        "w": 48,
+        "h": 34,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "C2",
+        "kind": "capacitor",
+        "x": 742,
+        "y": 327,
+        "w": 48,
+        "h": 34,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "L1",
+        "kind": "inductor",
+        "x": 279,
+        "y": 147,
+        "w": 56,
+        "h": 38,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "R1",
+        "kind": "resistor",
+        "x": 436,
+        "y": 876,
+        "w": 62,
+        "h": 26,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "J1",
+        "kind": "connector",
+        "x": 745,
+        "y": 879,
+        "w": 72,
+        "h": 44,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "J2",
+        "kind": "connector",
+        "x": 899,
+        "y": 699,
+        "w": 72,
+        "h": 44,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "L2",
+        "kind": "inductor",
+        "x": 437,
+        "y": 513,
+        "w": 56,
+        "h": 38,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "L3",
+        "kind": "inductor",
+        "x": 742,
+        "y": 514,
+        "w": 56,
+        "h": 38,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "D1",
+        "kind": "diode",
+        "x": 120,
+        "y": 691,
+        "w": 50,
+        "h": 22,
+        "expected_rotation": 90,
+        "rotation": 90,
+        "extra": false
+      },
+      {
+        "refdes": "L4",
+        "kind": "inductor",
+        "x": 586,
+        "y": 513,
+        "w": 56,
+        "h": 38,
+        "expected_rotation": 90,
+        "rotation": 90,
+        "extra": false
+      },
+      {
+        "refdes": "U1",
+        "kind": "ic",
+        "x": 438,
+        "y": 144,
+        "w": 92,
+        "h": 58,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "LED1",
+        "kind": "led",
+        "x": 742,
+        "y": 696,
+        "w": 30,
+        "h": 30,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      },
+      {
+        "refdes": "J3",
+        "kind": "connector",
+        "x": 903,
+        "y": 508,
+        "w": 72,
+        "h": 44,
+        "expected_rotation": 90,
+        "rotation": 90,
+        "extra": false
+      },
+      {
+        "refdes": "LED2",
+        "kind": "led",
+        "x": 281,
+        "y": 325,
+        "w": 30,
+        "h": 30,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": false
+      }
+    ],
+    "extras": [
+      {
+        "refdes": "X1",
+        "kind": "diode",
+        "x": 648,
+        "y": 157,
+        "w": 50,
+        "h": 22,
+        "expected_rotation": 0,
+        "rotation": 0,
+        "extra": true
+      }
+    ],
+    "defects": [
+      {
+        "component_kind": "diode",
+        "kind": "extra_component",
+        "refdes": "X1",
+        "bbox": [
+          623,
+          146,
+          673,
+          168
+        ]
+      }
+    ]
+  },
+  "scene_b": null
+}

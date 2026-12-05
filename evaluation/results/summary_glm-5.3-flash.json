@@ -1,0 +1,8 @@
+{
+  "model": "glm-5.3-flash",
+  "thinking": false,
+  "tag": "",
+  "tasks": 72,
+  "mean_reward": 0.7278,
+  "elapsed_sec": 0.0
+}

@@ -1,0 +1,3 @@
+[submodule "repository/click"]
+	path = repository/click
+	url = https://github.com/pallets/click.git

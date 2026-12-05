@@ -1,0 +1,119 @@
+{
+  "all_mutations_detected": true,
+  "results": {
+    "defect_localization:correct_oracle": {
+      "reward": 1.0,
+      "failed_checks": [],
+      "expected_failures": [],
+      "detected": true,
+      "regression_ok": true
+    },
+    "defect_localization:wrong_refdes": {
+      "reward": 0.8,
+      "failed_checks": [
+        "answer"
+      ],
+      "expected_failures": [
+        "answer"
+      ],
+      "detected": true,
+      "regression_ok": true
+    },
+    "defect_localization:shifted_bbox": {
+      "reward": 0.4,
+      "failed_checks": [
+        "bbox"
+      ],
+      "expected_failures": [
+        "bbox"
+      ],
+      "detected": true,
+      "regression_ok": true
+    },
+    "defect_localization:missing_evidence": {
+      "reward": 0.9,
+      "failed_checks": [
+        "evidence"
+      ],
+      "expected_failures": [
+        "evidence"
+      ],
+      "detected": true,
+      "regression_ok": true
+    },
+    "defect_localization:malformed_json": {
+      "reward": 0.0,
+      "failed_checks": [
+        "schema",
+        "answer",
+        "bbox",
+        "evidence"
+      ],
+      "expected_failures": [
+        "schema",
+        "answer",
+        "bbox",
+        "evidence"
+      ],
+      "detected": true,
+      "regression_ok": true
+    },
+    "reference_comparison:correct_oracle": {
+      "reward": 1.0,
+      "failed_checks": [],
+      "expected_failures": [],
+      "detected": true,
+      "regression_ok": true
+    },
+    "reference_comparison:wrong_refdes": {
+      "reward": 0.4,
+      "failed_checks": [
+        "answer"
+      ],
+      "expected_failures": [
+        "answer"
+      ],
+      "detected": true,
+      "regression_ok": true
+    },
+    "reference_comparison:wrong_defect_type": {
+      "reward": 0.8,
+      "failed_checks": [
+        "defect_type"
+      ],
+      "expected_failures": [
+        "defect_type"
+      ],
+      "detected": true,
+      "regression_ok": true
+    },
+    "reference_comparison:missing_evidence": {
+      "reward": 0.9,
+      "failed_checks": [
+        "evidence"
+      ],
+      "expected_failures": [
+        "evidence"
+      ],
+      "detected": true,
+      "regression_ok": true
+    },
+    "reference_comparison:malformed_json": {
+      "reward": 0.0,
+      "failed_checks": [
+        "schema",
+        "answer",
+        "defect_type",
+        "evidence"
+      ],
+      "expected_failures": [
+        "schema",
+        "answer",
+        "defect_type",
+        "evidence"
+      ],
+      "detected": true,
+      "regression_ok": true
+    }
+  }
+}

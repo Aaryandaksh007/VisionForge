@@ -1,0 +1,8 @@
+{
+  "name": "visionforge-evaluation",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "z-ai-web-dev-sdk": "0.0.18"
+  }
+}

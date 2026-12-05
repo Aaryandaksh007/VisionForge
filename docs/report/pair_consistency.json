@@ -1,0 +1,53 @@
+{
+  "glm-4.6v": {
+    "pairs_evaluated": 24,
+    "both_correct": 18,
+    "original_only": 3,
+    "twin_only": 3,
+    "neither": 0,
+    "pair_consistency": 0.75,
+    "raw_accuracy": 0.875,
+    "by_family": {
+      "defect_identification": {
+        "both": 0,
+        "one": 3,
+        "none": 0
+      },
+      "defect_classification": {
+        "both": 2,
+        "one": 1,
+        "none": 0
+      },
+      "defect_localization": {
+        "both": 3,
+        "one": 0,
+        "none": 0
+      },
+      "component_counting": {
+        "both": 3,
+        "one": 0,
+        "none": 0
+      },
+      "spatial_relation": {
+        "both": 3,
+        "one": 0,
+        "none": 0
+      },
+      "multi_hop_spatial": {
+        "both": 2,
+        "one": 1,
+        "none": 0
+      },
+      "reference_comparison": {
+        "both": 3,
+        "one": 0,
+        "none": 0
+      },
+      "orientation_check": {
+        "both": 2,
+        "one": 1,
+        "none": 0
+      }
+    }
+  }
+}

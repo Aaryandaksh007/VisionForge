@@ -1,0 +1,33 @@
+{
+  "pairs": 5,
+  "skipped_api_errors": 2,
+  "unrotated_accuracy": 0.8,
+  "rotated_accuracy": 0.8,
+  "detail": [
+    {
+      "family": "defect_identification",
+      "unrotated": 0.0,
+      "rotated": 0.0
+    },
+    {
+      "family": "defect_classification",
+      "unrotated": 1.0,
+      "rotated": 1.0
+    },
+    {
+      "family": "defect_localization",
+      "unrotated": 1.0,
+      "rotated": 1.0
+    },
+    {
+      "family": "component_counting",
+      "unrotated": 1.0,
+      "rotated": 1.0
+    },
+    {
+      "family": "spatial_relation",
+      "unrotated": 1.0,
+      "rotated": 1.0
+    }
+  ]
+}

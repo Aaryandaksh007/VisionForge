@@ -1,0 +1,101 @@
+{
+  "model": "glm-5.3-flash",
+  "items": [
+    {
+      "task_id": "vf-ident-easy-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: Inspect the board and identify the defective component. Answer with its reference designator (for example R14). If the board has no defect, answer NONE.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-ident-medium-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: Inspect the board and identify the defective component. Answer with its reference designator (for example R14). If the board has no defect, answer NONE.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-ident-hard-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: Inspect the board and identify the defective component. Answer with its reference designator (for example R14). If the board has no defect, answer NONE.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-class-easy-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: Component C2 on this board is defective. Classify the defect. Choose exactly one value from: missing_component, rotated_component, solder_bridge, wrong_component, polarity_reversed, shifted_component, extra_component.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-class-medium-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: Component J2 on this board is defective. Classify the defect. Choose exactly one value from: missing_component, rotated_component, solder_bridge, wrong_component, polarity_reversed, shifted_component, extra_component.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-class-hard-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: Component R2 on this board is defective. Classify the defect. Choose exactly one value from: missing_component, rotated_component, solder_bridge, wrong_component, polarity_reversed, shifted_component, extra_component.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-local-easy-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: Locate component U2. Return its bounding box as [x1, y1, x2, y2] in image pixel coordinates, where (x1, y1) is the top-left corner and (x2, y2) is the bottom-right corner.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-local-medium-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: Locate component J1. Return its bounding box as [x1, y1, x2, y2] in image pixel coordinates, where (x1, y1) is the top-left corner and (x2, y2) is the bottom-right corner.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-local-hard-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: Locate component L1. Return its bounding box as [x1, y1, x2, y2] in image pixel coordinates, where (x1, y1) is the top-left corner and (x2, y2) is the bottom-right corner.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-count-easy-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: How many capacitor components are visible on this board? Answer with an integer.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-count-medium-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: How many connector components are visible on this board? Answer with an integer.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-count-hard-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: How many inductor components are visible on this board? Answer with an integer.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-spatial-easy-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: Which component is immediately left component LED1? Answer with its reference designator.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-spatial-medium-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: Which component is immediately right component D2? Answer with its reference designator.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-spatial-hard-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: Which component is immediately left component C1? Answer with its reference designator.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-hop2-easy-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: Which component is immediately below of the component that is immediately below of component C1? Answer with its reference designator.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-hop2-medium-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: Which component is immediately above of the component that is immediately above of component R5? Answer with its reference designator.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-hop2-hard-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: Which component is immediately left of the component that is immediately below of component R3? Answer with its reference designator.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-compare-easy-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: Board A is the reference. Board B is the same design with exactly one manufacturing defect. Identify which component differs between the two boards, and classify the defect.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-compare-medium-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: Board A is the reference. Board B is the same design with exactly one manufacturing defect. Identify which component differs between the two boards, and classify the defect.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-compare-hard-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: Board A is the reference. Board B is the same design with exactly one manufacturing defect. Identify which component differs between the two boards, and classify the defect.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-orient-easy-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: Is component C2 oriented correctly relative to its silkscreen footprint? Answer yes or no.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-orient-medium-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: Is component D3 oriented correctly relative to its silkscreen footprint? Answer yes or no.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    },
+    {
+      "task_id": "vf-orient-hard-01",
+      "prompt": "You are answering a question about a printed circuit board photograph.\nThe photograph is NOT available to you. Answer from the question text alone.\n\nQuestion: Is component U3 oriented correctly relative to its silkscreen footprint? Answer yes or no.\n\nReturn only a JSON object: {\"answer\": <value>, \"confidence\": 0.0}.\nIf the question cannot be answered without the image, give your best guess anyway.\n"
+    }
+  ]
+}

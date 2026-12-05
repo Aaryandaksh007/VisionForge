@@ -1,0 +1,24 @@
+{"task_id": "vf-ident-easy-01", "raw": "```json\n{\n  \"answer\": \"NONE\",\n  \"confidence\": 0.0\n}\n```"}
+{"task_id": "vf-ident-medium-01", "raw": "```json\n{\n  \"answer\": \"NONE\",\n  \"confidence\": 0.0\n}\n```"}
+{"task_id": "vf-ident-hard-01", "raw": "```json\n{\n  \"answer\": \"NONE\",\n  \"confidence\": 0.0\n}\n```"}
+{"task_id": "vf-class-easy-01", "raw": "```json\n{\"answer\": \"missing_component\", \"confidence\": 0.0}\n```"}
+{"task_id": "vf-class-medium-01", "raw": "```json\n{\n    \"answer\": \"wrong_component\",\n    \"confidence\": 0.0\n}\n```"}
+{"task_id": "vf-class-hard-01", "raw": "```json\n{\n  \"answer\": \"wrong_component\",\n  \"confidence\": 0.0\n}\n```"}
+{"task_id": "vf-local-easy-01", "raw": "```json\n{\n  \"answer\": [0, 0, 0, 0],\n  \"confidence\": 0.0\n}\n```"}
+{"task_id": "vf-local-medium-01", "raw": "```json\n{\n  \"answer\": null,\n  \"confidence\": 0.0\n}\n```"}
+{"task_id": "vf-local-hard-01", "raw": "```json\n{\n  \"answer\": null,\n  \"confidence\": 0.0\n}\n```"}
+{"task_id": "vf-count-easy-01", "raw": "```json\n{\n    \"answer\": 0,\n    \"confidence\": 0.0\n}\n```"}
+{"task_id": "vf-count-medium-01", "raw": "```json\n{\n    \"answer\": 0,\n    \"confidence\": 0.0\n}\n```"}
+{"task_id": "vf-count-hard-01", "raw": "```json\n{\n    \"answer\": 0,\n    \"confidence\": 0.0\n}\n```"}
+{"task_id": "vf-spatial-easy-01", "raw": "```json\n{\n  \"answer\": \"Cannot be determined from the question text alone.\",\n  \"confidence\": 0.0\n}\n```"}
+{"task_id": "vf-spatial-medium-01", "raw": "```json\n{\n  \"answer\": \"Cannot be determined without the image.\",\n  \"confidence\": 0.0\n}\n```"}
+{"task_id": "vf-spatial-hard-01", "raw": "```json\n{\n  \"answer\": \"Unknown\",\n  \"confidence\": 0.0\n}\n```"}
+{"task_id": "vf-hop2-easy-01", "raw": "```json\n{\n  \"answer\": \"Unknown\",\n  \"confidence\": 0.0\n}\n```"}
+{"task_id": "vf-hop2-medium-01", "raw": "```json\n{\n    \"answer\": \"R4\",\n    \"confidence\": 0.0\n}\n```"}
+{"task_id": "vf-hop2-hard-01", "raw": "```json\n{\n  \"answer\": \"R4\",\n  \"confidence\": 0.0\n}\n```"}
+{"task_id": "vf-compare-easy-01", "raw": "```json\n{\n  \"answer\": \"The component that differs and the classification of the defect cannot be determined from the provided question text alone, as the photograph is required for visual inspection.\",\n  \"confidence\": 0.0\n}\n```"}
+{"task_id": "vf-compare-medium-01", "raw": "```json\n{\n  \"answer\": \"Cannot be determined without the image of the printed circuit boards.\",\n  \"confidence\": 0.0\n}\n```"}
+{"task_id": "vf-compare-hard-01", "raw": "```json\n{\n  \"answer\": \"The component and defect cannot be identified without the image of the printed circuit boards.\",\n  \"confidence\": 0.0\n}\n```"}
+{"task_id":"vf-orient-easy-01","raw":"```json\n{\n  \"answer\": \"no\",\n  \"confidence\": 0.0\n}\n```"}
+{"task_id":"vf-orient-medium-01","raw":"```json\n{\n    \"answer\": \"no\",\n    \"confidence\": 0.0\n}\n```"}
+{"task_id":"vf-orient-hard-01","raw":"```json\n{\"answer\": \"no\", \"confidence\": 0.0}\n```"}

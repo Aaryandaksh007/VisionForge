@@ -1,0 +1,92 @@
+{
+  "generated_at": "2026-12-05T16:01:53Z",
+  "task_count": 8,
+  "passed": 8,
+  "failed": 0,
+  "results": [
+    {
+      "task_id": "vf-ident-medium-01-rot90",
+      "family": "defect_identification",
+      "difficulty": "medium",
+      "nop_reward": 0.0,
+      "oracle_reward": 1.0,
+      "oracle_exit": 0,
+      "verifier_exit": 0,
+      "pass": true
+    },
+    {
+      "task_id": "vf-class-medium-01-rot90",
+      "family": "defect_classification",
+      "difficulty": "medium",
+      "nop_reward": 0.0,
+      "oracle_reward": 1.0,
+      "oracle_exit": 0,
+      "verifier_exit": 0,
+      "pass": true
+    },
+    {
+      "task_id": "vf-local-medium-01-rot90",
+      "family": "defect_localization",
+      "difficulty": "medium",
+      "nop_reward": 0.0,
+      "oracle_reward": 1.0,
+      "oracle_exit": 0,
+      "verifier_exit": 0,
+      "pass": true
+    },
+    {
+      "task_id": "vf-count-medium-01-rot90",
+      "family": "component_counting",
+      "difficulty": "medium",
+      "nop_reward": 0.0,
+      "oracle_reward": 1.0,
+      "oracle_exit": 0,
+      "verifier_exit": 0,
+      "pass": true
+    },
+    {
+      "task_id": "vf-spatial-medium-01-rot90",
+      "family": "spatial_relation",
+      "difficulty": "medium",
+      "nop_reward": 0.0,
+      "oracle_reward": 1.0,
+      "oracle_exit": 0,
+      "verifier_exit": 0,
+      "pass": true
+    },
+    {
+      "task_id": "vf-hop2-medium-01-rot90",
+      "family": "multi_hop_spatial",
+      "difficulty": "medium",
+      "nop_reward": 0.0,
+      "oracle_reward": 1.0,
+      "oracle_exit": 0,
+      "verifier_exit": 0,
+      "pass": true
+    },
+    {
+      "task_id": "vf-compare-medium-01-rot90",
+      "family": "reference_comparison",
+      "difficulty": "medium",
+      "nop_reward": 0.0,
+      "oracle_reward": 1.0,
+      "oracle_exit": 0,
+      "verifier_exit": 0,
+      "pass": true
+    },
+    {
+      "task_id": "vf-orient-medium-01-rot90",
+      "family": "orientation_check",
+      "difficulty": "medium",
+      "nop_reward": 0.0,
+      "oracle_reward": 1.0,
+      "oracle_exit": 0,
+      "verifier_exit": 0,
+      "pass": true
+    }
+  ],
+  "commands": {
+    "nop": "harbor run -p <task_dir> -a nop -k 1 -o <out> --no-delete -y",
+    "oracle": "harbor run -p <task_dir> -a oracle -k 1 -o <out> --no-delete -y"
+  }
+}

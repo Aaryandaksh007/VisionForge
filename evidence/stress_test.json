@@ -1,0 +1,80 @@
+{
+  "profiles": [
+    {
+      "profile": "easy",
+      "components": 14,
+      "blur_sigma": 0.0,
+      "noise_sigma": 0.0,
+      "defect_scale": 1.0,
+      "samples": 4,
+      "passed": 4,
+      "mean_min_contrast": 43.09,
+      "mean_min_label_ink": 63.0,
+      "gate_failures": {}
+    },
+    {
+      "profile": "medium",
+      "components": 20,
+      "blur_sigma": 0.55,
+      "noise_sigma": 0.012,
+      "defect_scale": 0.9,
+      "samples": 4,
+      "passed": 4,
+      "mean_min_contrast": 38.09,
+      "mean_min_label_ink": 58.5,
+      "gate_failures": {}
+    },
+    {
+      "profile": "hard",
+      "components": 26,
+      "blur_sigma": 0.95,
+      "noise_sigma": 0.028,
+      "defect_scale": 0.78,
+      "samples": 4,
+      "passed": 4,
+      "mean_min_contrast": 35.55,
+      "mean_min_label_ink": 39.8,
+      "gate_failures": {}
+    },
+    {
+      "profile": "stress_blur",
+      "components": 26,
+      "blur_sigma": 1.8,
+      "noise_sigma": 0.028,
+      "defect_scale": 0.78,
+      "samples": 4,
+      "passed": 0,
+      "mean_min_contrast": 29.66,
+      "mean_min_label_ink": 0.0,
+      "gate_failures": {
+        "silkscreen_legibility": 104
+      }
+    },
+    {
+      "profile": "stress_noise",
+      "components": 26,
+      "blur_sigma": 0.95,
+      "noise_sigma": 0.075,
+      "defect_scale": 0.78,
+      "samples": 4,
+      "passed": 4,
+      "mean_min_contrast": 39.5,
+      "mean_min_label_ink": 29.2,
+      "gate_failures": {}
+    },
+    {
+      "profile": "stress_extreme",
+      "components": 30,
+      "blur_sigma": 2.2,
+      "noise_sigma": 0.09,
+      "defect_scale": 0.7,
+      "samples": 4,
+      "passed": 0,
+      "mean_min_contrast": 34.67,
+      "mean_min_label_ink": 0.0,
+      "gate_failures": {
+        "silkscreen_legibility": 104
+      }
+    }
+  ]
+}
