@@ -8,4 +8,5 @@ Dockerfile text eol=lf
 *.toml text eol=lf
 *.png binary
 *.jpg binary
+*.mp4 binary
 *.sealed binary
