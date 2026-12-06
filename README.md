@@ -234,7 +234,7 @@ Key findings:
 | Verifier mutation | wrong answers are rejected | `evidence/mutation.json` (10/10) |
 | Text-only blindness | questions are not answerable without pixels | `evaluation/results/blindness.json` (no flags) |
 
-Charts, tables, and the interactive showcase (`docs/report/showcase.html`) live in `docs/report/`, and the rendered 1080p YouTube walkthrough video with voiceover and captions is at [`docs/visionforge-qa-demo.mp4`](docs/visionforge-qa-demo.mp4).
+Charts and tables are in `docs/report/`.
 
 ## Reproducibility
 

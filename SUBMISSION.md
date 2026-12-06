@@ -10,7 +10,6 @@
 | Validation evidence | `evidence/matrix.json` (72/72), `evidence/matrix-pairs.json` (48/48), `evidence/matrix-rotation.json` (8/8), `evidence/mutation.json`, `tests/` |
 | Model evaluation findings | `evaluation/results/`, `docs/report/metrics.json`, `docs/report/pair_consistency.json`, `docs/report/summary.md` |
 | Interactive judge workbench | `docs/report/showcase.html` (`visionforge showcase`) |
-| Demo walkthrough video | `docs/visionforge-qa-demo.mp4` (`1920x1080`, `89.0s`, voiceover + captions) |
 | Parametric stress sweep | `evidence/stress_test.json` (`visionforge stress-test`) |
 | Technical explanation | `README.md`, `docs/report/` |
 | Baseline repository | `repository/click` at `cf19179e`, `repository/BASELINE.md` |
